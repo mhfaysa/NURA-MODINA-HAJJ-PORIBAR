@@ -1,0 +1,77 @@
+/* ============================================
+   NURA MODINA HAJJ PORIBAR — Global Styles
+   ============================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Noto+Serif+Bengali:wght@400;600&family=Lato:wght@300;400;700&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --gold:        #C9A84C;
+  --dark-gold:   #A07830;
+  --green:       #1B5E20;
+  --light-green: #2E7D32;
+  --cream:       #FDF8EE;
+  --dark:        #0D1B0E;
+  --white:       #FFFFFF;
+  --text-dark:   #1a1a1a;
+  --text-muted:  #5a5a5a;
+  --border:      rgba(0,0,0,0.08);
+
+  /* Admin vars */
+  --admin-bg:      #F0F2F5;
+  --admin-sidebar: #0D1B0E;
+  --admin-card:    #FFFFFF;
+  --admin-accent:  #C9A84C;
+  --admin-text:    #1a1a1a;
+  --admin-muted:   #6B7280;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Lato', sans-serif;
+  background: var(--cream);
+  color: var(--text-dark);
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif;
+  line-height: 1.2;
+}
+
+.bengali {
+  font-family: 'Noto Serif Bengali', serif;
+}
+
+a { text-decoration: none; color: inherit; }
+button { cursor: pointer; font-family: 'Lato', sans-serif; }
+img { max-width: 100%; height: auto; }
+input, textarea, select { font-family: 'Lato', sans-serif; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--dark-gold); }
+
+/* Page fade animation */
+.page-enter {
+  animation: pageEnter 0.35s ease forwards;
+}
+
+@keyframes pageEnter {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Utility */
+.text-center { text-align: center; }
+.text-gold   { color: var(--gold); }
+.text-green  { color: var(--light-green); }
